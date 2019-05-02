@@ -1,4 +1,5 @@
 What's this project for?
+
 This project is planned as a small and simple replacement for dual 8" floppy drive GMD-70 (ГМД-70) used with Soviet made PDP-11 compatible computers DVK (ДВК) and Electronica-60 (Электроника-60).
 At the process of design, emulator is tested as working with MS1201.02 (МС1201.02) board, but will be tested also with MS1201.01 later, also with I4 (И4) interface board when I'll get one and maybe even with original PDP-11 RX01 controller card if I'll ever get one.
 
@@ -16,3 +17,7 @@ cons:
 
 What's the status of this project?
 At the moment I have made prototype on prototyping board. It's working with basic features - it emulates two floppy drives DX0: and DX1:. RT-11 is booting stable, drives can be initialised, files can be read and written. Additional features will be added soon, like, simple command line interface on serial line, floppy image download and upload over xmodem protocol, Arduino compatible loader for firmware upgrades, printer port connector I mentioned before.
+
+How it's made?
+MCU program is written on native C language, it's compiled under linux CLI with simple makefile. Should be easily switch it to any IDE or even as Arduino project.
+Schematics and board are (being) designed with P-CAD 2006. Yeah, I know. I'm an oldfart, but, hey, I'm grown to this CAD and while I can make anything I need with it, I'm still using it.
