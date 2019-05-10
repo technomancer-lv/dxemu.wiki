@@ -12,6 +12,7 @@ There are several (planned) pros of this emulator:
 + can be used to reliably boot computer and to make another boot disks, for example, MX format 5" disks.
 + same connector that's used for floppy connection is also used for parallel printer connection. I'm planning to add Centronics compatible printer port connector on finished board.
 cons:
+
 - not as fast as I thought it will be because of flash memory 4K block erase only. It takes time to read-modify-write to change only 128-byte sector.
 - computer board needs one small physical modification (shorted resistor) so it gets enough power from CPU board.
 - directly compatible with MC1201.01 and .02 boards (DVK computer), but it needs adapter cable to connect it to I4 floppy interface board used in Electronica-60 computer as it uses different pinout than DVK. If I'll manage to stuff all on one board, there might be second connector on my emulator board for compatibility with I4. 
