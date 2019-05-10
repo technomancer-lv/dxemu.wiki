@@ -23,3 +23,4 @@ At the moment I have made prototype on prototyping board. It's working with basi
 How it's made?
 MCU program is written on native C language, it's compiled under linux CLI with simple makefile. Should be easily switch it to any IDE or even as Arduino project.
 Schematics and board are (being) designed with P-CAD 2006. Yeah, I know. I'm an oldfart and pirate, but, hey, I'm grown to this CAD and while I can make anything I need with it, I'm still using it.
+At the moment I'm busy with PCB design, so for some time there will be no updates on firmware.
